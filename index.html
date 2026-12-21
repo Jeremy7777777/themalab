@@ -99,7 +99,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
   -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--line);
 }
-.topbar img { height: 30px; width: auto; }
+.topbar img { height: clamp(30px, 4vw, 36px); width: auto; }
 @media (prefers-color-scheme: dark) { .topbar img { filter: brightness(0) invert(1); } }
 .topbar .call {
   display: inline-flex; align-items: center; gap: 6px;
@@ -135,7 +135,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
   width: 230px; height: auto; opacity: .13; pointer-events: none;
   user-select: none;
 }
-.hero .logo { height: 44px; width: auto; margin-bottom: 30px; }
+.hero .logo { height: clamp(42px, 7vw, 62px); width: auto; margin-bottom: 30px; }
 .hero .tagline { color: var(--on-navy-quiet); font-size: 15px; font-weight: 600; margin: 0 0 10px; }
 .hero h1 {
   margin: 0 0 14px;
@@ -339,7 +339,7 @@ footer {
   background: var(--navy-deep); color: var(--on-navy-quiet);
   font-size: 13px; line-height: 1.8;
 }
-footer .flogo { height: 28px; width: auto; margin-bottom: 14px; opacity: .92; }
+footer .flogo { height: clamp(28px, 4.2vw, 36px); width: auto; margin-bottom: 14px; opacity: .92; }
 footer p { margin: 0; }
 footer .biz { color: var(--on-navy-quiet); }
 footer .biz span + span::before { content: " · "; opacity: .7; }
