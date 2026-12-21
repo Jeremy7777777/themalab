@@ -83,7 +83,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
   overflow: hidden;
 }
 @media (min-width: 820px) {
-  .sheet { margin: 24px auto 40px; border-radius: 22px; box-shadow: 0 14px 48px rgb(15 27 51 / .16); min-height: 0; }
+  .sheet { margin: 0 auto 40px; border-radius: 0 0 22px 22px; box-shadow: 0 14px 48px rgb(15 27 51 / .16); min-height: 0; }
   body { padding: 0 16px; }
 }
 
@@ -112,6 +112,11 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .topbar .call .glyph { width: 18px; height: 18px; flex: none; }
 .topbar .call:active { transform: scale(.97); }
 @media (prefers-color-scheme: dark) { .topbar .call { background: #2B5FC4; } }
+@media (min-width: 820px) {
+  .topbar { max-width: 780px; margin: 24px auto 0; padding: 10px 18px; border: 1px solid var(--line); border-bottom: 1px solid var(--line); border-radius: 22px 22px 0 0; }
+  .topbar .call { min-height: 36px; padding: 0 14px; font-size: 13px; gap: 5px; }
+  .topbar .call .glyph { width: 15px; height: 15px; }
+}
 
 /* ── 표지 (히어로) ── */
 .hero {
