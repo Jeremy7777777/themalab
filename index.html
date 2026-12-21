@@ -109,6 +109,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
   font-size: 14px; font-weight: 700;
   transition: transform 120ms ease-out;
 }
+.topbar .call .glyph { width: 18px; height: 18px; flex: none; }
 .topbar .call:active { transform: scale(.97); }
 @media (prefers-color-scheme: dark) { .topbar .call { background: #2B5FC4; } }
 
@@ -210,7 +211,10 @@ section.body + section.body { padding-top: 44px; }
 .tl .yr small { display: block; margin-top: 4px; font-size: 12px; font-weight: 600; color: var(--quiet); letter-spacing: 0; }
 .tl h3 { margin: 0 0 4px; font-size: 16px; font-weight: 700; line-height: 1.4; }
 .tl p { margin: 0; color: var(--quiet); font-size: 14px; }
-.tl ul { margin: 0; padding: 0 0 0 16px; color: var(--quiet); font-size: 14px; }
+.tl ul { margin: 0; padding: 0 0 0 14px; color: var(--quiet); font-size: 14px; line-height: 1.5; }
+.tl ul li { margin: 0 0 2px; }
+.tl ul li:last-child { margin-bottom: 0; }
+@media (min-width: 600px) { .tl ul.cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 18px; } }
 .tl li > div { min-width: 0; }
 @media (max-width: 460px) {
   .tl li { grid-template-columns: 1fr; gap: 6px; padding: 16px; }
@@ -406,7 +410,7 @@ footer .made { margin-top: 14px; padding-top: 14px; border-top: 1px solid rgb(25
         <div class="yr">15'–24'<small>선거 기획·홍보</small></div>
         <div>
           <h3>선거 기획 및 홍보 마케팅</h3>
-          <ul>
+          <ul class="cols">
             <li>제20대 총선 경북권 후보</li>
             <li>제7회 지방선거 경북도지사</li>
             <li>제21대 총선 경북권 후보</li>
